@@ -5,7 +5,7 @@ title: Tao Gong
 
 <div class="header">
   <h1>Tao Gong</h1>
-  <p class="subtitle">PhD, PhD in Mathematics</p>
+  <p class="subtitle">PhD in Mathematics</p>
 </div>
 
 <div class="content">
